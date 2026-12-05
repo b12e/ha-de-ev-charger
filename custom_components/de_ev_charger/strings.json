@@ -1,0 +1,93 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "dé EV Charger (local)",
+        "description": "Connect to the charger over the local network. The local key comes from the Tuya cloud or the Smart Life QR login.",
+        "data": {
+          "name": "Name",
+          "host": "IP address",
+          "device_id": "Device ID",
+          "local_key": "Local key",
+          "protocol_version": "Protocol version"
+        }
+      },
+      "reconfigure": {
+        "title": "Reconfigure charger",
+        "description": "Update the IP address or the local key (it changes whenever the charger is re-paired in the app).",
+        "data": {
+          "host": "IP address",
+          "local_key": "Local key",
+          "protocol_version": "Protocol version"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not read the charger. Check the IP, device ID and local key, and close the Smart Life app (the charger accepts one local connection at a time)."
+    },
+    "abort": {
+      "already_configured": "This charger is already configured.",
+      "reconfigure_successful": "Charger updated."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "scan_interval": "Poll interval"
+        },
+        "data_description": {
+          "scan_interval": "How often to read the charger. Reading never makes it beep."
+        }
+      }
+    }
+  },
+  "selector": {
+    "protocol_version": {
+      "options": {
+        "auto": "Detect automatically",
+        "3.5": "3.5",
+        "3.4": "3.4",
+        "3.3": "3.3"
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "status": {
+        "name": "Status",
+        "state": {
+          "sleep": "Sleep",
+          "idle": "Idle",
+          "plugged_in": "Plugged in",
+          "charging": "Charging",
+          "waiting": "Waiting",
+          "fault": "Fault",
+          "paused": "Paused",
+          "charged": "Charged"
+        }
+      },
+      "power": { "name": "Power" },
+      "current": { "name": "Current" },
+      "voltage": { "name": "Voltage" },
+      "temperature": { "name": "Temperature" },
+      "session_energy": { "name": "Session energy" },
+      "session_duration": { "name": "Session duration" },
+      "last_session_energy": { "name": "Last session energy" },
+      "last_session_duration": { "name": "Last session duration" },
+      "raw_state": { "name": "Raw state" },
+      "alarm": { "name": "Alarm" }
+    },
+    "switch": {
+      "charging_session": { "name": "Charging session" },
+      "scheduled_charging": { "name": "Scheduled charging" }
+    },
+    "time": {
+      "schedule_start_time": { "name": "Schedule start time" },
+      "schedule_end_time": { "name": "Schedule end time" }
+    },
+    "number": {
+      "current_setpoint": { "name": "Current setpoint" }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "domain": "de_ev_charger",
+  "name": "dé EV Charger (local)",
+  "codeowners": ["@b12e"],
+  "config_flow": true,
+  "documentation": "https://github.com/b12e/ha-de-ev-charger",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/b12e/ha-de-ev-charger/issues",
+  "loggers": ["tinytuya"],
+  "requirements": ["tinytuya>=1.20.0"],
+  "version": "1.0.0"
+}
