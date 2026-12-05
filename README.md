@@ -71,6 +71,10 @@ night and "off" lets it charge straight away.
 
 ## Credits
 
+The dé logo in `brand/` belongs to Depow / dé and is used only to identify the
+device in Home Assistant (served locally since HA 2026.3).
+
+
 DP map and decoding are taken from
 [lachand/EV_charger](https://github.com/lachand/EV_charger) (MIT), which does a
 lot more. Use that one if you want solar surplus or tariff regulation.
